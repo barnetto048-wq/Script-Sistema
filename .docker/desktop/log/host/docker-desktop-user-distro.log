@@ -1,0 +1,60 @@
+-------------------------------------------------------------------------------->8
+[2026-05-26T23:13:13.696054893Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/Michael/.docker/contexts
+[2026-05-26T23:13:13.707447878Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/Michael/.docker/contexts os.Symlink <HOME>/.docker/contexts -> /mnt/c/Users/Michael/.docker/contexts
+-------------------------------------------------------------------------------->8
+[2026-05-26T23:13:14.635611928Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/Michael/.aws, linkPath = <HOME>/.aws
+-------------------------------------------------------------------------------->8
+[2026-05-26T23:13:15.525684544Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/Michael/.azure, linkPath = <HOME>/.azure
+-------------------------------------------------------------------------------->8
+[2026-05-26T23:13:16.836005130Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/Michael/.docker/features.json, linkPath = ~/.docker/features.json
+-------------------------------------------------------------------------------->8
+[2026-05-26T23:13:17.604385810Z][docker-desktop-user-distro.version][W] failed to read component versions: open /opt/docker-desktop/componentsVersion.json: no such file or directory
+[2026-05-26T23:13:17.616228855Z][docker-desktop-user-distro] changed the mode of the socket /mnt/wsl/docker-desktop/shared-sockets/host-services/extension-manager.sock to 0660
+[2026-05-26T23:13:17.616577286Z][docker-desktop-user-distro] changed the mode of the socket /mnt/wsl/docker-desktop/shared-sockets/host-services/modules-manager.sock to 0660
+[2026-05-26T23:13:17.616732500Z][docker-desktop-user-distro] changed the mode of the socket /mnt/wsl/docker-desktop/shared-sockets/host-services/docker-desktop-build.sock to 0660
+[2026-05-26T23:13:17.616998223Z][docker-desktop-user-distro] changed the mode of the socket /mnt/wsl/docker-desktop/shared-sockets/host-services/http-proxy.sock to 0660
+[2026-05-26T23:13:17.617282748Z][docker-desktop-user-distro.ipc] 291bf345-LinuxProxyCMD -> /mnt/wsl/docker-desktop/shared-sockets/host-services/backend.sock BackendAPI
+[2026-05-26T23:13:17.647864146Z][docker-desktop-user-distro.apiproxy] Requested propagation is rprivate. Skipping mount-point propagation check for /var/run/docker.sock
+[2026-05-26T23:13:17.653852374Z][docker-desktop-user-distro.apiproxy] mounting /var/run/docker.sock to /mnt/wsl/docker-desktop-bind-mounts/SUSE-Linux-Enterprise-15-SP6/docker.sock
+[2026-05-26T23:13:17.656752030Z][docker-desktop-user-distro.ipc] 8028aab3-WSLIntegrationProxy -> /mnt/wsl/docker-desktop/shared-sockets/host-services/backend.sock BackendCLI
+[2026-05-26T23:13:17.669309337Z][docker-desktop-user-distro.ipc] 3e19338b-CrossDistroService -> /var/run/docker.sock WSL2DistroProxy
+[2026-05-26T23:13:17.671534134Z][docker-desktop-user-distro.ipc] run 45c6cf37-cross-distro for component SUSE-Linux-Enterprise-15-SP6 on /mnt/wsl/docker-desktop/shared-sockets/guest-services/distro-services/suse-linux-enterprise-15-sp6.sock
+[2026-05-26T23:13:17.674891630Z][docker-desktop-user-distro.ipc] starting c8c9f677-dockerCLISock for component WSLIntegrationProxy on /var/run/docker-cli.sock
+[2026-05-26T23:13:17.699591109Z][docker-desktop-user-distro] creating symlink for /usr/bin/docker-credential-desktop.exe
+[2026-05-26T23:13:17.700488488Z][docker-desktop-user-distro] cli tools directory /mnt/wsl/docker-desktop/cli-tools has contents
+[2026-05-26T23:13:17.700696706Z][docker-desktop-user-distro] populating cli tools from /mnt/wsl/docker-desktop/cli-tools
+[2026-05-26T23:13:17.701680693Z][docker-desktop-user-distro] creating symlink for /usr/bin/docker
+[2026-05-26T23:13:17.704994785Z][docker-desktop-user-distro] creating symlink for /usr/bin/hub-tool
+[2026-05-26T23:13:17.705303713Z][docker-desktop-user-distro] creating symlink for /usr/local/bin/kubectl
+[2026-05-26T23:13:17.707497406Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-agent
+[2026-05-26T23:13:17.708632106Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-ai
+[2026-05-26T23:13:17.709751505Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-buildx
+[2026-05-26T23:13:17.711227035Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-compose
+[2026-05-26T23:13:17.712414640Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-debug
+[2026-05-26T23:13:17.714070686Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-desktop
+[2026-05-26T23:13:17.716207174Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-dhi
+[2026-05-26T23:13:17.718204451Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-extension
+[2026-05-26T23:13:17.720217428Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-init
+[2026-05-26T23:13:17.721646454Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-mcp
+[2026-05-26T23:13:17.722870462Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-model
+[2026-05-26T23:13:17.724177478Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-offload
+[2026-05-26T23:13:17.725310477Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-pass
+[2026-05-26T23:13:17.726660297Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-sandbox
+[2026-05-26T23:13:17.728109024Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-sbom
+[2026-05-26T23:13:17.729479745Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-scout
+[2026-05-26T23:13:17.733270780Z][docker-desktop-user-distro] creating symlink for /usr/share/bash-completion/completions/docker
+[2026-05-26T23:13:17.738331226Z][docker-desktop-user-distro] creating symlink for /usr/share/fish/vendor_completions.d/docker.fish
+[2026-05-26T23:13:17.743112248Z][docker-desktop-user-distro] creating symlink for /usr/share/zsh/vendor-completions/_docker
+[2026-05-26T23:13:17.744193643Z][docker-desktop-user-distro] cli tools successfully installed
+[2026-05-26T23:13:17.744330255Z][docker-desktop-user-distro] creating symlink for /usr/bin/docker-compose
+[2026-05-26T23:13:17.745275439Z][docker-desktop-user-distro] docker-desktop-user-distro proxy has started
+[2026-05-26T23:13:18.802042814Z][docker-desktop-user-distro.ipc] (b8e4e95d-0-1) 45c6cf37-cross-distro S<-C b63d8a9f-cross-distro-router GET /check
+[2026-05-26T23:13:18.802570413Z][docker-desktop-user-distro.ipc] (b8e4e95d-0-1-1) 3e19338b-CrossDistroService C->S WSL2DistroProxy GET /docker-api-proxy/ping
+[2026-05-26T23:13:18.803522475Z][docker-desktop-user-distro.ipc] (8ad95f61-1) 291bf345-LinuxProxyCMD C->S BackendAPI POST /usage/docker-api: {"request":"DockerDesktopGo"}
+[2026-05-26T23:13:18.808826705Z][docker-desktop-user-distro.ipc][W] (8ad95f61-1) 291bf345-LinuxProxyCMD C<-S e8d89d77-BackendAPI POST /usage/docker-api (5.353596ms): Not Found
+[2026-05-26T23:13:18.809663314Z][docker-desktop-user-distro.ipc] (8ad95f61-2) 291bf345-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"GET","urlPath":"/docker-api-proxy/ping","userAgent":"..."}
+[2026-05-26T23:13:18.815193143Z][docker-desktop-user-distro.ipc] (8ad95f61-2) 291bf345-LinuxProxyCMD C<-S e8d89d77-BackendAPI POST /idle/api-call-start (5.955893ms): OK
+[2026-05-26T23:13:18.816312927Z][docker-desktop-user-distro.ipc] (8ad95f61-3) 291bf345-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"GET","urlPath":"/docker-api-proxy/ping","userAgent":"..."}
+[2026-05-26T23:13:18.820405050Z][docker-desktop-user-distro.ipc] (8ad95f61-3) 291bf345-LinuxProxyCMD C<-S e8d89d77-BackendAPI POST /idle/api-call-stop (4.481439ms): OK
+[2026-05-26T23:13:18.821033883Z][docker-desktop-user-distro.ipc] (b8e4e95d-0-1-1) 3e19338b-CrossDistroService C<-S UnknownServer GET /docker-api-proxy/ping (18.472782ms): OK
+[2026-05-26T23:13:18.821421497Z][docker-desktop-user-distro.ipc] (b8e4e95d-0-1) 45c6cf37-cross-distro S->C b63d8a9f-cross-distro-router GET /check (19.382088ms): OK

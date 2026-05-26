@@ -1,0 +1,28 @@
+#1779837319
+sh abl.sh
+#1779837324
+abl.sh
+#1779837418
+ls
+#1779837434
+exit
+#1779837526
+whoami
+#1779837606
+sudo Michael
+#1779837616
+su Michael
+#1779837765
+abl.sh
+#1779837781
+ls
+#1779837895
+find . -name "*.sh"
+#1779838209
+whoami
+#1779838219
+pwd
+#1779838229
+ls /root
+#1779838242
+find / -name "*.sh" 2>/dev/null
